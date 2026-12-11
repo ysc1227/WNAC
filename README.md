@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://ysc1227.github.io/WNAC-demo/"><img src="assets/badges/audio-demo.svg" alt="Audio demo" height="38"></a>
   <a href="https://github.com/ysc1227/WNAC"><img src="assets/badges/source-code.svg" alt="Source code" height="38"></a>
+  <a href="https://huggingface.co/Ochodus/WNAC" title="Hugging Face · Public release coming soon"><img src="assets/badges/models.svg" alt="Hugging Face models — public release coming soon" height="38"></a>
   <a href="docs/REPRODUCIBILITY.md"><img src="assets/badges/reproducibility.svg" alt="Reproducibility guide" height="38"></a>
   <a href="https://github.com/ysc1227/WNAC-demo"><img src="assets/badges/demo-source.svg" alt="Demo site source" height="38"></a>
 </p>
@@ -53,11 +54,22 @@ can be built with:
 docker build -t wnac .
 ```
 
-Datasets and trained checkpoints are not bundled with the source. This source
-snapshot does not provide public download links for the paper's trained WNAC
-checkpoints. See [model/configuration mapping and required artifacts](docs/REPRODUCIBILITY.md#models-and-checkpoints)
+Datasets and trained checkpoints are not bundled with the source. See
+[model/configuration mapping and required artifacts](docs/REPRODUCIBILITY.md#models-and-checkpoints)
 before running the examples. CLAP and metric backbones may download weights on
 first use. Dataset paths in YAML files use `/data`; update them for your environment.
+
+## Pretrained models
+
+Model repository: **[Ochodus/WNAC on Hugging Face](https://huggingface.co/Ochodus/WNAC)**.
+
+The planned release includes WNAC codecs at 8.0, 4.6 and 2.6 kbps, the 8.0 kbps
+Reordered and Blockwise + balanced CE priors, and the 4.6 kbps Blockwise prior.
+The repository is **currently private**; public access will open after the
+camera-ready submission and conference presentation.
+
+Model weights use **CC BY-NC 4.0**, separately from the source-code license.
+For commercial licensing inquiries, contact **mario1470@hanyang.ac.kr**.
 
 ## Source layout
 

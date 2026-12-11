@@ -49,6 +49,13 @@ class ReadmeAssetTests(unittest.TestCase):
         self.assertIn('href="docs/REPRODUCIBILITY.md"', readme)
         self.assertNotIn("img.shields.io", readme)
 
+    def test_models_link_marks_the_private_prerelease(self):
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn('href="https://huggingface.co/Ochodus/WNAC"', readme)
+        self.assertIn('src="assets/badges/models.svg"', readme)
+        self.assertIn("currently private", readme)
+        self.assertIn("CC BY-NC 4.0", readme)
+
 
 if __name__ == "__main__":
     unittest.main()

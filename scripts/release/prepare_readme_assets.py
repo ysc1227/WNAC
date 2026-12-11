@@ -16,6 +16,9 @@ BADGES = {
                    '<rect x="14" y="11" width="4" height="7" rx="2"/>'),
     "source-code": (150, "Source Code", "#1e293b",
                     '<path d="m6 5-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/>'),
+    "models": (154, "Models · Soon", "#8a5a00",
+               '<path d="m10 1 8 4.5v9L10 19l-8-4.5v-9L10 1Z"/>'
+               '<path d="m2 5.5 8 4.5 8-4.5M10 10v9"/>'),
     "reproducibility": (164, "Reproducibility", "#0f766e",
                         '<path d="M3 2h10l4 4v12H3zM13 2v5h4M6 10h8M6 14h6"/>'),
     "demo-source": (156, "Demo Source", "#475569",
@@ -65,7 +68,7 @@ def main():
     for name, values in BADGES.items():
         (badges / f"{name}.svg").write_text(badge_svg(*values))
     (figures / "wnac-overview.svg").write_text(framed)
-    print(f"Created four badges and the framed, unchanged paper figure under {args.output}")
+    print(f"Created {len(BADGES)} badges and the framed, unchanged paper figure under {args.output}")
 
 
 if __name__ == "__main__":

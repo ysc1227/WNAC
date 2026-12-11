@@ -32,6 +32,7 @@ EXPLICIT_FILES = (
     "assets/README.md",
     "assets/badges/audio-demo.svg",
     "assets/badges/source-code.svg",
+    "assets/badges/models.svg",
     "assets/badges/reproducibility.svg",
     "assets/badges/demo-source.svg",
     "assets/figures/wnac-overview.svg",
