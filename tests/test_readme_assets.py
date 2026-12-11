@@ -49,6 +49,13 @@ class ReadmeAssetTests(unittest.TestCase):
         self.assertIn('href="docs/REPRODUCIBILITY.md"', readme)
         self.assertNotIn("img.shields.io", readme)
 
+    def test_paper_placeholder_points_to_the_proceedings_notice(self):
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn('href="#paper"', readme)
+        self.assertIn('src="assets/badges/paper.svg"', readme)
+        self.assertIn("## Paper\n", readme)
+        self.assertIn("official proceedings link", readme)
+
     def test_models_link_marks_the_private_prerelease(self):
         readme = (ROOT / "README.md").read_text()
         self.assertIn('href="https://huggingface.co/Ochodus/WNAC"', readme)

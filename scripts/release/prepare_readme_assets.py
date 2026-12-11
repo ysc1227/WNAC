@@ -10,6 +10,8 @@ import struct
 
 
 BADGES = {
+    "paper": (144, "Paper · Soon", "#4338ca",
+              '<path d="M4 2h9l4 4v12H4zM13 2v5h4M7 10h7M7 13h7M7 16h4"/>'),
     "audio-demo": (152, "Audio Demo", "#c2410c",
                    '<path d="M3 12V10a7 7 0 0 1 14 0v2"/>'
                    '<rect x="2" y="11" width="4" height="7" rx="2"/>'

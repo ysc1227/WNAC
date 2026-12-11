@@ -11,9 +11,13 @@
 </p>
 
 <p align="center">
+  <a href="#paper" title="Official proceedings link coming soon"><img src="assets/badges/paper.svg" alt="Paper — proceedings link coming soon" height="38"></a>
   <a href="https://ysc1227.github.io/WNAC-demo/"><img src="assets/badges/audio-demo.svg" alt="Audio demo" height="38"></a>
   <a href="https://github.com/ysc1227/WNAC"><img src="assets/badges/source-code.svg" alt="Source code" height="38"></a>
   <a href="https://huggingface.co/Ochodus/WNAC" title="Hugging Face · Public release coming soon"><img src="assets/badges/models.svg" alt="Hugging Face models — public release coming soon" height="38"></a>
+</p>
+
+<p align="center">
   <a href="docs/REPRODUCIBILITY.md"><img src="assets/badges/reproducibility.svg" alt="Reproducibility guide" height="38"></a>
   <a href="https://github.com/ysc1227/WNAC-demo"><img src="assets/badges/demo-source.svg" alt="Demo site source" height="38"></a>
 </p>
@@ -30,6 +34,10 @@ WNAC studies temporal scale allocation in multiscale residual vector
 quantization. Its autoregressive audio (AAR) prior supports codec-order,
 coarse-to-fine reordered, and blockwise prediction, with token or block-balanced
 cross entropy.
+
+## Paper
+
+The official proceedings link will be added here when available.
 
 ## Setup
 
