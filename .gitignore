@@ -1,0 +1,78 @@
+# Local secrets / machine-specific config
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.tools/
+.agents/
+.aws/
+.codex/
+
+# Python caches / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local training / evaluation artifacts
+runs/
+results/
+/results
+results_local/
+eval_set/
+plot/
+logs/
+wandb/
+nohup.out
+*.log
+events.out.tfevents.*
+
+# Local checkpoints / model caches
+ckpt/
+checkpoints/
+pretrained/
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.dac
+
+# Local datasets / generated manifests
+/datasets/
+/data/
+/samples/
+
+# Generated media / numeric arrays
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.aac
+*.npy
+*.npz
+
+# External reference repos copied locally
+third_party/
+
+# Generated/reference documents
+paper/*.pdf
+
+# Private paper preparation and generated submission packages
+/paper/rebuttal/
+/paper/submission/
+/paper/AuthorKit27/records/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+$include:
+  - conf/aar/wnac_1_blockwise_pivot005_balanced_ce_050/base.yml
+
+# L = 0.98 * L_token + 0.02 * L_block; all other settings match lambda 0.5.
+loss_balance_lambda: 0.02

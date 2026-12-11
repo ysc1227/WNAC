@@ -1,0 +1,5 @@
+$include:
+  - conf/aar/wnac_1_sequential_pivot005/base.yml
+
+seed: 1
+save_path: runs/aar/wnac_1_sequential_pivot005/seed1

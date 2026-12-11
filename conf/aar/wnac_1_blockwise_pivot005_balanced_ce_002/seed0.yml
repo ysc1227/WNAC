@@ -1,0 +1,5 @@
+$include:
+  - conf/aar/wnac_1_blockwise_pivot005_balanced_ce_002/base.yml
+
+seed: 0
+save_path: runs/aar/wnac_1_blockwise_pivot005_balanced_ce_002/seed0

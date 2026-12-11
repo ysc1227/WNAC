@@ -1,0 +1,84 @@
+AAR.input_dim: 512
+AAR.frame_size: auto
+AAR.aln: 1
+AAR.aln_gamma_init: 1e-3
+AAR.shared_aln: False
+AAR.use_scale_order: True
+AAR.use_blockwise: False
+AAR.prediction_mode: stage
+loss_balance: token
+data_protocol: fixed_full_condition
+
+# Shape-matched pivot005 WaveScale tokenizer + 15-step scale-order AAR prior.
+# Stages are sorted from the pivot/coarsest scale to the finest scale, but
+# equal-scale stages are predicted sequentially rather than as one block.
+
+# Optimization
+AdamW.betas: [0.8, 0.99]
+AdamW.lr: 0.0001
+AdamW.weight_decay: 0.05
+
+WarmupLin0LR.peak_lr: 0.0001
+WarmupLin0LR.wp_ratio: 0.03
+WarmupLin0LR.wd: 0.05
+WarmupLin0LR.wd_end: 0
+WarmupLin0LR.wp0: 0.005
+WarmupLin0LR.wpe: 0.01
+
+amp: false
+val_batch_size: 16
+device: cuda
+num_iters: 250000
+save_iters: [10000, 20000, 30000, 50000, 100000, 200000]
+valid_freq: 500
+sample_freq: 5000
+num_workers: 12
+val_idx: [0, 1, 2, 3, 4, 5, 6, 7]
+seed: 0
+duration: 1
+use_ema: False
+ema_decay: 0.9999
+save_path: runs/aar/wnac_1_reordered_pivot005_shape_matched
+vae_path: runs/8.00kbps/wavescale_15_1024_pivot005_shape_matched/best/wnac/weights.pth
+
+VolumeNorm.db: [const, -16]
+
+# Transforms
+build_transform.preprocess:
+  - Identity
+build_transform.augment_prob: 0.2
+build_transform.augment:
+  - NoiseFloor
+  - ShiftPhase
+  - Equalizer
+build_transform.postprocess:
+  - VolumeNorm
+  - RescaleAudio
+
+# Data: AudioSet training and validation splits.
+batch_size: 16
+train/AudioDataset.duration: 10
+train/AudioDataset.n_examples: 10000000
+
+val/AudioDataset.duration: 10
+val/build_transform.augment_prob: 1.0
+val/AudioDataset.n_examples: 1000
+
+test/AudioDataset.duration: 10
+test/build_transform.augment_prob: 1.0
+test/AudioDataset.n_examples: 1000
+
+AudioLoader.shuffle: true
+AudioDataset.without_replacement: true
+
+train/build_dataset.folders:
+  general:
+    - /data/audioset/train
+
+val/build_dataset.folders:
+  general:
+    - /data/audioset/val
+
+test/build_dataset.folders:
+  general:
+    - /data/audioset/val

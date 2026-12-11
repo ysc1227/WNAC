@@ -1,0 +1,20 @@
+$include:
+  - conf/8.00kbps/wavescale_15_1024_pivot005_shape_matched.yml
+
+# Pure upscale ablation for the shape-matched 0.05-pivot schedule.
+#
+# The corresponding WNAC uses 15 stages and an expanded scale sum of 9.30.
+# This variant keeps the same stage count, pivot, endpoint, and scale sum, but
+# replaces the V-shaped order with a monotonic power curve. The exponent
+# p=0.642043 is chosen so that
+#
+#   scale_i = 0.05 + 0.95 * (i / 14)^p
+#
+# sums to 9.30. Compared with the smooth 21-stage upscale schedule, the lower
+# stage count forces a much faster rise from the 0.05 pivot while preserving
+# the same nominal 8.01 kbps token budget.
+WNAC.scale_factor: [0.050000, 0.224526, 0.322354, 0.403340, 0.475019,
+                    0.540488, 0.601400, 0.658764, 0.713258, 0.765360,
+                    0.815426, 0.863727, 0.910480, 0.955857, 1.000000]
+WNAC.use_wavescale: False
+WNAC.quantizer_dropout_mode: prefix

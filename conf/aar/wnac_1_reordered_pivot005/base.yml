@@ -1,0 +1,15 @@
+$include:
+  - conf/aar/wnac_1_reordered.yml
+
+# Reordered next-stage AAR on the 21-stage pivot-0.05 WNAC tokenizer.
+# Use the same data protocol as the pivot005 token-CE seed group.
+AAR.use_scale_order: True
+AAR.use_blockwise: False
+AAR.block_strategy: same_scale
+AAR.prediction_mode: stage
+
+loss_balance: token
+data_protocol: legacy_train_crop_inplace
+
+vae_path: runs/8.00kbps/wavescale_21_1024_pivot005/best/wnac/weights.pth
+save_iters: [10000, 50000, 100000, 200000]
