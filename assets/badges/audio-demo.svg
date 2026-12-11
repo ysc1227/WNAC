@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="38" viewBox="0 0 152 38" role="img" aria-labelledby="title">
+  <title id="title">Audio Demo</title>
+  <rect x="0.5" y="0.5" width="151" height="37" rx="18.5" fill="#c2410c" stroke="#ffffff" stroke-opacity=".16"/>
+  <g transform="translate(15 9)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V10a7 7 0 0 1 14 0v2"/><rect x="2" y="11" width="4" height="7" rx="2"/><rect x="14" y="11" width="4" height="7" rx="2"/></g>
+  <text x="46" y="24" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Audio Demo</text>
+</svg>

@@ -27,6 +27,9 @@ class PublicSourceExportTests(unittest.TestCase):
             "LICENSES/Apache-2.0.txt", "LICENSES/VAR-MIT.txt",
             "scripts/data/prepare_eval_manifest.py",
             "scripts/evaluation/summarize_aar_seeds.py",
+            "assets/figures/wnac-overview.svg", "assets/badges/audio-demo.svg",
+            "assets/badges/source-code.svg", "assets/badges/reproducibility.svg",
+            "assets/badges/demo-source.svg", "assets/README.md",
         ):
             self.assertIn(Path(name), selected)
 

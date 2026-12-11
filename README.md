@@ -1,10 +1,29 @@
-# Wavescale Neural Audio Codec (WNAC)
+<h1 align="center">WNAC · Wavescale Neural Audio Codec</h1>
 
-Code for **Wavescale Neural Audio Codec: Token-Efficient Multiscale Residual
-Quantization via Residual-Aware Scale Ordering**.
+<p align="center">
+  <strong>Token-Efficient Multiscale Residual Quantization<br>
+  via Residual-Aware Scale Ordering</strong>
+</p>
 
-[Demo website](https://ysc1227.github.io/WNAC-demo/) ·
-[Demo source](https://github.com/ysc1227/WNAC-demo)
+<p align="center">
+  Seung-Chan Yu · Chan-Yang Ju · Dong-Ho Lee<br>
+  <em>Hanyang University</em>
+</p>
+
+<p align="center">
+  <a href="https://ysc1227.github.io/WNAC-demo/"><img src="assets/badges/audio-demo.svg" alt="Audio demo" height="38"></a>
+  <a href="https://github.com/ysc1227/WNAC"><img src="assets/badges/source-code.svg" alt="Source code" height="38"></a>
+  <a href="docs/REPRODUCIBILITY.md"><img src="assets/badges/reproducibility.svg" alt="Reproducibility guide" height="38"></a>
+  <a href="https://github.com/ysc1227/WNAC-demo"><img src="assets/badges/demo-source.svg" alt="Demo site source" height="38"></a>
+</p>
+
+<p align="center">
+  <a href="assets/figures/wnac-overview.svg"><img src="assets/figures/wnac-overview.svg" width="100%" alt="WNAC architecture: a fine-to-coarse-to-fine residual code hierarchy and pivot-first blockwise autoregressive prediction conditioned on CLAP."></a>
+</p>
+
+<p align="center">
+  <sub>Residual-aware scale ordering for audio tokenization, with pivot-first blockwise autoregressive generation.</sub>
+</p>
 
 WNAC studies temporal scale allocation in multiscale residual vector
 quantization. Its autoregressive audio (AAR) prior supports codec-order,

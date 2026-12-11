@@ -29,6 +29,12 @@ SOURCE_TREES = {
     "tests": {".py"},
 }
 EXPLICIT_FILES = (
+    "assets/README.md",
+    "assets/badges/audio-demo.svg",
+    "assets/badges/source-code.svg",
+    "assets/badges/reproducibility.svg",
+    "assets/badges/demo-source.svg",
+    "assets/figures/wnac-overview.svg",
     "docs/REPRODUCIBILITY.md",
     "docs/evaluation/README.md",
     "docs/evaluation/audioset_val_527x10_seed0.csv",
